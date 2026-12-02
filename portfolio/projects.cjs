@@ -22,7 +22,7 @@ module.exports = [
     visualAlt: t('BeeWork Produktvisual: iPhone und Apple Watch mit amberfarbener Zeitanzeige.', 'BeeWork product visual: iPhone and Apple Watch with an amber time display.')
   },
   {
-    id: 'beefocus', name: 'BeeFocus', type: 'app', client: null, url: 'https://apps.apple.com/us/app/beefocus/id6753998003', detailPath: 'apps/beefocus/index.html', featured: true, accentColor: '#a78bfa',
+    id: 'beefocus', name: 'BeeFocus', type: 'app', client: null, url: 'https://apps.apple.com/de/app/beefocus/id6753998003', detailPath: 'apps/beefocus/index.html', featured: true, accentColor: '#a78bfa',
     icon: 'apps/beefocus/assets/BeeFocus.PNG', iconCrop: true, heroImage: 'assets/portfolio/beefocus-hero.png',
     tags: ['iOS', 'iPadOS', 'Focus Timer'],
     category: t('Fokus & Tagesplanung', 'Focus & daily planning'),
@@ -35,7 +35,7 @@ module.exports = [
     solution: t('Der Tagesplaner gibt Struktur, der Timer begleitet Fokus-Sessions und Statistiken machen den eigenen Verlauf sichtbar. Aufgaben, Habits und Journaling ergänzen diesen Ablauf.', 'The daily planner provides structure, the timer supports focus sessions and statistics show progress over time. Tasks, habits and journaling complete the flow.'),
     outcome: t('Eine im App Store verfügbare App verbindet Planung und Fokus. Die Detailansichten zeigen das Zusammenspiel von Aufgaben, Timer und persönlichen Auswertungen.', 'An app available on the App Store connects planning and focus. The detailed views show how tasks, the timer and personal statistics work together.'),
     technologies: ['iOS', 'iPadOS', 'Cloud-Sync', 'Homescreen-Widgets'],
-    cta: { href: 'https://apps.apple.com/us/app/beefocus/id6753998003', label: t('Im App Store ansehen', 'View on the App Store') },
+    cta: { href: 'https://apps.apple.com/de/app/beefocus/id6753998003', label: t('Im App Store ansehen', 'View on the App Store') },
     visualAlt: t('BeeFocus Produktvisual: Fokus-Timer auf dem iPhone und Aufgabenplanung auf dem iPad.', 'BeeFocus product visual: a focus timer on iPhone and task planning on iPad.')
   },
   {
