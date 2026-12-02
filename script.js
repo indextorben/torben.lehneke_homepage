@@ -774,13 +774,13 @@
     },
     "home-index": {
       de: {
-        title: "Torben Lehneke | Professionelle Websites & Webentwicklung",
-        description: "Individuelle Websites für Unternehmen, Selbstständige, Vereine und Privatkunden. Webdesign, Entwicklung, Relaunch und Wartung aus Malchin.",
+        title: "Webdesign Malchin: Website erstellen lassen | Torben Lehneke",
+        description: "Webdesign in Malchin: Ich erstelle Websites für Unternehmen, Selbstständige und Vereine. Persönlich betreut, vom Konzept bis zur Wartung.",
       },
       en: {
-        title: "Torben Lehneke | Professional websites & web development",
+        title: "Web design in Malchin: get your website built | Torben Lehneke",
         description:
-          "Individual websites for businesses, freelancers, associations and individuals. Web design, development, relaunches and maintenance from Malchin.",
+          "Web design in Malchin: I build websites for businesses, freelancers and associations. Personal support, from concept to maintenance.",
         text: {
           ".brand-sub": "IT · Malchin",
           "#navMenu .nav-link:nth-child(1)": "Services",
@@ -790,7 +790,7 @@
           "#navMenu .nav-link:nth-child(5)": "Reviews",
           "#navMenu .nav-link:nth-child(6)": "FAQ",
           "#navMenu .nav-link:nth-child(7)": "Contact",
-          ".eyebrow": "Torben Lehneke / Web development in Malchin",
+          ".eyebrow": "Torben Lehneke / Web design in Malchin",
           ".headline": "Fast IT solutions for your company",
           ".hero-actions .btn-primary": "Discuss your project",
           ".hero-actions .btn-ghost": "View projects",
@@ -913,7 +913,7 @@
           "#faq2 p":
             "Yes. You get a transparent quote before I start - with no obligation.",
           "#faq3 p":
-            "I am active in <strong>Malchin</strong> and also beyond depending on the project - just ask briefly.",
+            "Yes. I work in <strong>Malchin</strong> and, depending on the project, beyond. Just ask.",
           "#faq4 p":
             "It depends on scope and requirements. You get a clear breakdown before anything starts.",
           ".field label[for='name']": "Name <span aria-hidden='true'>*</span>",

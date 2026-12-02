@@ -36,8 +36,8 @@ function home(html){
   if(certificate){html=html.replace(certificate,'');html=html.replace(/(<section[^>]*id="bewertungen"[^>]*>[\s\S]*?<\/section>)/,match=>match+certificate);}
   html=generated(html,'footer','<div class="container footer-wordmark" aria-hidden="true">Torben<span>Lehneke.</span></div><nav class="container footer-explore" aria-label="Weitere Bereiche"><a href="#leistungen">'+local('Leistungen','Services')+' ↗</a><a href="#referenzen">'+local('Referenzen','Projects')+' ↗</a><a href="#kontakt">'+local('Kontakt','Contact')+' ↗</a><a href="#top">'+local('Nach oben','Back to top')+' ↑</a></nav>',(s,b)=>s.replace('<footer class="site-footer">','<footer class="site-footer">'+b));
   html=html.replace(/Schnelle IT-Lösungen für Ihr Unternehmen · IT in Malchin/g,'Professionelle Websites · Persönliche Betreuung · Malchin');
-  const title='Torben Lehneke | Professionelle Websites & Webentwicklung';
-  const description='Individuelle Websites für Unternehmen, Selbstständige, Vereine und Privatkunden. Webdesign, Entwicklung, Relaunch und Wartung aus Malchin.';
+  const title='Webdesign Malchin: Website erstellen lassen | Torben Lehneke';
+  const description='Webdesign in Malchin: Ich erstelle Websites für Unternehmen, Selbstständige und Vereine. Persönlich betreut, vom Konzept bis zur Wartung.';
   html=html.replace(/<title>.*?<\/title>/,'<title>'+title+'</title>')
     .replace(/(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*/g,'$1'+description)
     .replace(/(<meta (?:name|property)="(?:og:title|twitter:title)" content=")[^"]*/g,'$1'+title)
@@ -54,7 +54,7 @@ function renderAll(check){
     const target=path.join(root,file),current=fs.readFileSync(target,'utf8'),prefix=file==='404.html'?'/':file.startsWith('apps/')?'../../':'';
     let html=file==='index.html'?home(current):current;
     if(!html.includes('experience/site.css'))html=html.replace('</head>','<link rel="stylesheet" href="'+prefix+'experience/site.css?v=1" />\n</head>');
-    html=html.replace(/(src="(?:\.\.\/\.\.\/)?script\.js)(?:\?v=\d+)?/g,'$1?v=13')
+    html=html.replace(/(src="(?:\.\.\/\.\.\/)?script\.js)(?:\?v=\d+)?/g,'$1?v=14')
       .replace(/style\.css\?v=\d+/g,'style.css?v=11')
       .replace(/experience\/((?:home|web)\.(?:css|js))\?v=\d+/g,'experience/$1?v=3')
       .replace(/portfolio\/showcase\.css\?v=\d+/g,'portfolio/showcase.css?v=3')
