@@ -3,8 +3,23 @@
   "placeId": "ChIJx_KqUjQLrEcRjX5SgVSBxto",
   "profileUrl": "https://share.google/4dZfpvuU04rTXTcPK",
   "reviewUrl": "https://g.page/r/CY1-UoFUgcbaEBM/review",
-  "rating": null,
-  "userRatingCount": 0,
-  "fetchedAt": null,
-  "reviews": []
+  "rating": 3.8,
+  "userRatingCount": 10,
+  "fetchedAt": "2026-12-10T14:18:24.418Z",
+  "reviews": [
+    {
+      "author": "Tim",
+      "rating": 5,
+      "text": "Sehr gute App, kann mich jetzt viel besser auf meine Sachen Konzentrieren!",
+      "time": "vor einem Monat",
+      "publishTime": "2026-10-15T19:09:00.346568732Z"
+    },
+    {
+      "author": "Felix",
+      "rating": 1,
+      "text": "Nur KI generierter Code. GaLiGrü",
+      "time": "vor einem Monat",
+      "publishTime": "2026-10-23T09:12:07.284964181Z"
+    }
+  ]
 }
