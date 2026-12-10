@@ -1,6 +1,6 @@
 {
-  "_hinweis": "placeId + profileUrl + reviewUrl aus dem Google-Unternehmensprofil eintragen, dann `npm run reviews:fetch` (braucht GOOGLE_MAPS_API_KEY) und `npm run build`. Solange placeId leer ist, wird der Block nicht gerendert.",
-  "placeId": "",
+  "_hinweis": "placeId gehört zum Google-Unternehmensprofil „Torben Lehneke“. Der Workflow „Google-Bewertungen aktualisieren“ holt die Bewertungen wöchentlich – dafür muss das Repo-Secret GOOGLE_MAPS_API_KEY gesetzt sein. Lokal: GOOGLE_MAPS_API_KEY=… npm run reviews:fetch && npm run build. Daten älter als 30 Tage werden automatisch ausgeblendet.",
+  "placeId": "ChIJx_KqUjQLrEcRjX5SgVSBxto",
   "profileUrl": "https://share.google/4dZfpvuU04rTXTcPK",
   "reviewUrl": "https://g.page/r/CY1-UoFUgcbaEBM/review",
   "rating": null,
