@@ -135,6 +135,11 @@ function render() {
   const to = html.indexOf(END);
   if (from === -1 || to === -1) throw new Error('Marker google-reviews:start/end fehlen in index.html');
 
+  // Im Laufband nur Rezensionen ab minRating Sternen (data/google-reviews.json).
+  // Note und Anzahl oben bleiben unverändert die echten Google-Werte.
+  const minRating = Number(data.minRating) || 1;
+  const shown = data.reviews.filter((r) => (r.rating || 0) >= minRating);
+
   let block = '';
   const hasLinks = Boolean(data.profileUrl || data.reviewUrl);
   if (hasLinks) {
@@ -169,14 +174,14 @@ function render() {
             ${actions}
           </div>
         </div>
-${data.reviews.length ? `${ticker(data.reviews, 'Google-Bewertungen', 'Google reviews')}
+${shown.length ? `${ticker(shown, 'Google-Bewertungen', 'Google reviews')}
 ` : '\n'}`;
   }
 
   const next = `${html.slice(0, from + START.length)}${block}${html.slice(to)}`;
   if (next !== html) fs.writeFileSync(indexFile, next);
   console.log(block
-    ? `google-reviews: Block gerendert (${Math.min(data.reviews.length, MAX_CARDS)} Rezensionen im Laufband).`
+    ? `google-reviews: Block gerendert (${Math.min(shown.length, MAX_CARDS)} Rezensionen im Laufband).`
     : 'google-reviews: profileUrl/reviewUrl fehlen in data/google-reviews.json – Block bleibt leer.');
 }
 

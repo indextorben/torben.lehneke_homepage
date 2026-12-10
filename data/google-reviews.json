@@ -1,6 +1,7 @@
 {
-  "_hinweis": "placeId gehört zum Google-Unternehmensprofil „Torben Lehneke“. Der Workflow „Google-Bewertungen aktualisieren“ holt die Bewertungen wöchentlich – dafür muss das Repo-Secret GOOGLE_MAPS_API_KEY gesetzt sein. Lokal: GOOGLE_MAPS_API_KEY=… npm run reviews:fetch && npm run build. Daten älter als 30 Tage werden automatisch ausgeblendet.",
+  "_hinweis": "placeId gehört zum Google-Unternehmensprofil „Torben Lehneke“. Der Workflow „Google-Bewertungen aktualisieren“ holt die Bewertungen wöchentlich – dafür muss das Repo-Secret GOOGLE_MAPS_API_KEY gesetzt sein. Lokal: GOOGLE_MAPS_API_KEY=… npm run reviews:fetch && npm run build. Daten älter als 30 Tage werden automatisch ausgeblendet. minRating legt fest, ab wie vielen Sternen eine Rezension im Laufband erscheint; Note und Anzahl bleiben die echten Google-Werte.",
   "placeId": "ChIJx_KqUjQLrEcRjX5SgVSBxto",
+  "minRating": 5,
   "profileUrl": "https://share.google/4dZfpvuU04rTXTcPK",
   "reviewUrl": "https://g.page/r/CY1-UoFUgcbaEBM/review",
   "rating": 3.8,
