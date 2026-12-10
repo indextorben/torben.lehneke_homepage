@@ -29,6 +29,10 @@ const MAX_CARDS = 10;
 // mit der Kartenbreite aus style.css (330px) plus 18px Abstand.
 const TICKER_CARD_WIDTH = 348;
 const MIN_TICKER_WIDTH = 1700;
+// Google erlaubt Bewertungsinhalte (Sterne, Anzahl, Texte) höchstens 30 Tage
+// zwischenzuspeichern. Ältere Daten werden deshalb nicht mehr angezeigt –
+// die Buttons zum Profil bzw. zum Bewerten bleiben.
+const MAX_AGE_DAYS = 30;
 
 const readData = () => JSON.parse(fs.readFileSync(dataFile, 'utf8'));
 const esc = (s) => String(s == null ? '' : s)
@@ -49,7 +53,16 @@ async function fetchReviews() {
       'X-Goog-FieldMask': 'rating,userRatingCount,googleMapsUri,reviews',
     },
   });
-  if (!res.ok) throw new Error(`Places API ${res.status}: ${await res.text()}`);
+  if (!res.ok) {
+    const body = await res.text();
+    const hints = {
+      400: 'Place-ID oder Anfrage ungültig – placeId in data/google-reviews.json prüfen.',
+      403: 'Key abgelehnt – ist die „Places API (New)“ im Google-Cloud-Projekt aktiviert, ein Rechnungskonto verknüpft und der Key nicht auf Websites/IP-Adressen beschränkt?',
+      404: 'Ort nicht gefunden – placeId in data/google-reviews.json prüfen.',
+      429: 'Kontingent überschritten – später erneut versuchen.',
+    };
+    throw new Error(`Places API ${res.status}${hints[res.status] ? ` (${hints[res.status]})` : ''}: ${body}`);
+  }
   const place = await res.json();
 
   data.rating = typeof place.rating === 'number' ? place.rating : null;
@@ -103,8 +116,20 @@ ${half}
         </div>`;
 }
 
+function isFresh(data) {
+  if (!data.fetchedAt) return false;
+  const age = Date.now() - new Date(data.fetchedAt).getTime();
+  return Number.isFinite(age) && age <= MAX_AGE_DAYS * 24 * 60 * 60 * 1000;
+}
+
 function render() {
   const data = readData();
+  if (!isFresh(data) && (data.reviews.length || data.rating !== null)) {
+    console.warn(`google-reviews: Daten älter als ${MAX_AGE_DAYS} Tage (${data.fetchedAt}) – Bewertungen werden ausgeblendet, bis sie neu geholt sind.`);
+    data.rating = null;
+    data.userRatingCount = 0;
+    data.reviews = [];
+  }
   const html = fs.readFileSync(indexFile, 'utf8');
   const from = html.indexOf(START);
   const to = html.indexOf(END);
