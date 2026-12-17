@@ -908,14 +908,20 @@
           "#faq2-btn": "Do you offer a non-binding quote?<span class='acc-icon' aria-hidden='true'></span>",
           "#faq3-btn": "Do you also work in my region?<span class='acc-icon' aria-hidden='true'></span>",
           "#faq4-btn": "What does it cost?<span class='acc-icon' aria-hidden='true'></span>",
+          "#faq5-btn": "Do we work online or in person?<span class='acc-icon' aria-hidden='true'></span>",
+          "#faq6-btn": "How long does a website take?<span class='acc-icon' aria-hidden='true'></span>",
           "#faq1 p":
             "In most cases I reply quickly, often on the same day.",
           "#faq2 p":
             "Yes. You get a transparent quote before I start - with no obligation.",
           "#faq3 p":
-            "Yes. I work in <strong>Malchin</strong> and, depending on the project, beyond. Just ask.",
+            "Yes. I work in <strong>Malchin</strong> and the region, and online across Germany. Just ask.",
           "#faq4 p":
-            "It depends on scope and requirements. You get a clear breakdown before anything starts.",
+            "It depends on scope. We discuss pricing in the initial call, and you get a transparent quote before I start.",
+          "#faq5 p":
+            "Both are possible. We discuss your project online or, if you like, in person.",
+          "#faq6 p":
+            "For a simple website, plan for one to two months, counted from when texts and images are available. We settle the exact schedule in the initial call.",
           ".field label[for='name']": "Name <span aria-hidden='true'>*</span>",
           ".field label[for='email']": "Email <span aria-hidden='true'>*</span>",
           ".field label[for='emailConfirm']": "Confirm email <span aria-hidden='true'>*</span>",
