@@ -58,7 +58,7 @@ function renderAll(check){
       .replace(/style\.css\?v=\d+/g,'style.css?v=11')
       .replace(/experience\/((?:home|web)\.(?:css|js))\?v=\d+/g,'experience/$1?v=3')
       .replace(/portfolio\/showcase\.css\?v=\d+/g,'portfolio/showcase.css?v=3')
-      .replace(/experience\/site\.css\?v=\d+/g,'experience/site.css?v=2');
+      .replace(/experience\/site\.css\?v=\d+/g,'experience/site.css?v=3');
     if(file==='404.html')html=html.replace('<body>','<body data-experience="error">');
     if(current!==html){if(check)throw new Error(file+': experience needs rebuilding');fs.writeFileSync(target,html);console.log('Experience: '+file);}
   }
