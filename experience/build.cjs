@@ -54,7 +54,7 @@ function renderAll(check){
     const target=path.join(root,file),current=fs.readFileSync(target,'utf8'),prefix=file==='404.html'?'/':file.startsWith('apps/')?'../../':'';
     let html=file==='index.html'?home(current):current;
     if(!html.includes('experience/site.css'))html=html.replace('</head>','<link rel="stylesheet" href="'+prefix+'experience/site.css?v=1" />\n</head>');
-    html=html.replace(/(src="(?:\.\.\/\.\.\/)?script\.js)(?:\?v=\d+)?/g,'$1?v=15')
+    html=html.replace(/(src="(?:\.\.\/\.\.\/)?script\.js)(?:\?v=\d+)?/g,'$1?v=16')
       .replace(/style\.css\?v=\d+/g,'style.css?v=11')
       .replace(/experience\/((?:home|web)\.(?:css|js))\?v=\d+/g,'experience/$1?v=3')
       .replace(/portfolio\/showcase\.css\?v=\d+/g,'portfolio/showcase.css?v=3')

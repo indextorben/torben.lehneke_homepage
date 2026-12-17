@@ -236,10 +236,7 @@
           <header class="legal-hero">
             <span class="legal-eyebrow">Legal</span>
             <h1>Privacy for BeeFocus</h1>
-            <p class="lead">
-              At BeeFocus, we take data protection seriously. This privacy policy explains what data we process,
-              how we use it and what rights you have.
-            </p>
+            <p class="lead">BeeFocus works without an account, without ads and without tracking. As the provider I do not receive any data from the app. This policy explains what the app processes on your device and which Apple services are involved.</p>
           </header>
 
           <div class="legal-layout">
@@ -247,68 +244,68 @@
               <p class="legal-toc-title">Contents</p>
               <ol>
                 <li><a href="#verantwortlicher">1. Controller</a></li>
-                <li><a href="#erhobene-daten">2. Data collected</a></li>
-                <li><a href="#zweck">3. Purpose of processing</a></li>
-                <li><a href="#weitergabe">4. Sharing with third parties</a></li>
-                <li><a href="#rechte">5. User rights</a></li>
-                <li><a href="#aenderungen">6. Changes</a></li>
+                <li><a href="#erhobene-daten">2. What BeeFocus processes</a></li>
+                <li><a href="#zweck">3. Purposes and legal bases</a></li>
+                <li><a href="#weitergabe">4. Recipients</a></li>
+                <li><a href="#speicherdauer">5. Retention</a></li>
+                <li><a href="#rechte">6. Your rights</a></li>
+                <li><a href="#aenderungen">7. Changes</a></li>
               </ol>
             </nav>
 
             <article class="legal-article">
               <section class="legal-block" id="verantwortlicher">
                 <h2>1. Controller</h2>
-                <p>The controller responsible for data processing is:</p>
-                <p>
-                  Torben Lehneke<br />
-                  Email:
-                  <a class="inline-link" href="mailto:lehneketorben@gmail.com">lehneketorben@gmail.com</a>
-                </p>
+                <p>Torben Lehneke<br />Neu Panstorf 38 B, 17139 Malchin<br />Germany<br />Email: <a class="inline-link" href="mailto:lehneketorben@gmail.com">lehneketorben@gmail.com</a></p>
               </section>
 
               <section class="legal-block" id="erhobene-daten">
-                <h2>2. Data collected</h2>
+                <h2>2. What BeeFocus processes</h2>
                 <ul class="legal-list">
-                  <li>Timer data (e.g. focus and break times, sessions)</li>
-                  <li>Tasks / todos (stored locally on the device)</li>
-                  <li>Optional: name or email, if provided by the user</li>
+                  <li><strong>Tasks, habits, timer sessions, statistics and settings:</strong> They stay on your device. If you use iCloud, they sync between your devices through your private iCloud space. I have no access to it.</li>
+                  <li><strong>Widgets, Apple Watch and Live Activities:</strong> The app exchanges data with these parts on your own devices.</li>
+                  <li><strong>Calendar (optional):</strong> BeeFocus adds events for your tasks to your calendar and removes them when you delete the task.</li>
+                  <li><strong>Camera and photos (optional):</strong> You can attach photos to tasks.</li>
+                  <li><strong>Microphone and speech recognition (optional):</strong> You can enter tasks and questions by voice. If your device supports recognition without internet, the recording stays on the device. Otherwise Apple may process the recording for recognition.</li>
+                  <li><strong>Screen Time and app blocking (optional):</strong> For Focus mode you choose apps to block. iOS manages the selection. I do not learn which apps you choose.</li>
+                  <li><strong>Apple Intelligence (optional):</strong> On suitable devices the assistant “Bee” uses Apple’s on-device language model. Your input is not sent to me.</li>
+                  <li><strong>Notifications (optional):</strong> Reminders are triggered by your device.</li>
+                  <li><strong>Purchases:</strong> You buy BeeFocus Pro through the App Store. Apple handles payment and billing. I do not receive payment data.</li>
                 </ul>
+                <p>iOS asks for each permission separately. You can revoke them at any time in iOS settings.</p>
               </section>
 
               <section class="legal-block" id="zweck">
-                <h2>3. Purpose of processing</h2>
-                <p>The processed data is used only to provide app functionality, for example:</p>
+                <h2>3. Purposes and legal bases</h2>
                 <ul class="legal-list">
-                  <li>Storing and managing todos</li>
-                  <li>Timer functions and progress display</li>
-                  <li>Synchronization via iCloud (if enabled)</li>
-                  <li>Notifications</li>
+                  <li>Providing the app’s functions: Art. 6(1)(b) GDPR.</li>
+                  <li>Permissions you confirm in the system (camera, microphone, calendar and others): Art. 6(1)(a) GDPR.</li>
+                  <li>Answering your support requests by email: Art. 6(1)(b) and (f) GDPR.</li>
                 </ul>
               </section>
 
               <section class="legal-block" id="weitergabe">
-                <h2>4. Sharing with third parties</h2>
-                <p>No personal data is shared with third parties.</p>
+                <h2>4. Recipients</h2>
+                <p>I do not pass on data from the app. Apple services are involved in using it (iCloud, App Store, speech recognition, Apple Intelligence). Apple processes data under its own responsibility and privacy terms.</p>
+              </section>
+
+              <section class="legal-block" id="speicherdauer">
+                <h2>5. Retention</h2>
+                <p>Data stays until you delete it in the app or remove the app. iCloud data stays until you delete it in iCloud settings. I delete support emails once the request is resolved and no retention duty applies.</p>
               </section>
 
               <section class="legal-block" id="rechte">
-                <h2>5. User rights</h2>
-                <p>
-                  You have the right to access your stored data, correct it or request deletion.
-                  Please contact us at
-                  <a class="inline-link" href="mailto:lehneketorben@gmail.com">lehneketorben@gmail.com</a>.
-                </p>
+                <h2>6. Your rights</h2>
+                <p>You have the right to access, rectification, erasure, restriction of processing, data portability and objection. You can withdraw consent at any time. Because I do not store data from the app, I can only give access to data you sent me yourself. Write to me at <a class="inline-link" href="mailto:lehneketorben@gmail.com">lehneketorben@gmail.com</a>.</p>
+                <p>You can also lodge a complaint with a data protection authority, for example the State Commissioner for Data Protection and Freedom of Information of Mecklenburg-Western Pomerania.</p>
               </section>
 
               <section class="legal-block" id="aenderungen">
-                <h2>6. Changes to this policy</h2>
-                <p>
-                  We reserve the right to change this privacy policy at any time.
-                  The latest version is always available here.
-                </p>
+                <h2>7. Changes</h2>
+                <p>I update this policy when the app changes. The current version is always available here.</p>
               </section>
 
-              <p class="legal-date">Version: October 2025</p>
+              <p class="legal-date">As of: December 2026</p>
             </article>
           </div>
         </div>
@@ -319,8 +316,8 @@
         <div class="container">
           <header class="legal-hero">
             <span class="legal-eyebrow">Legal</span>
-            <h1>Terms and Conditions for BeeFocus</h1>
-            <p class="lead">Version: June 2026</p>
+            <h1>Terms of Use for BeeFocus</h1>
+            <p class="lead">As of: December 2026</p>
           </header>
 
           <div class="legal-layout">
@@ -328,138 +325,83 @@
               <p class="legal-toc-title">Contents</p>
               <ol>
                 <li><a href="#geltungsbereich">1. Scope</a></li>
-                <li><a href="#leistungsbeschreibung">2. Description of Services</a></li>
-                <li><a href="#voraussetzungen">3. Requirements for Use</a></li>
-                <li><a href="#abonnement">4. Subscription &amp; Payment</a></li>
-                <li><a href="#nutzungsrechte">5. Rights of Use</a></li>
-                <li><a href="#verfuegbarkeit">6. Availability</a></li>
-                <li><a href="#haftung">7. Disclaimer of Liability</a></li>
-                <li><a href="#datenschutz">8. Privacy</a></li>
-                <li><a href="#aenderungen">9. Changes</a></li>
-                <li><a href="#recht">10. Applicable Law</a></li>
-                <li><a href="#kontakt">11. Contact</a></li>
+                <li><a href="#leistungsbeschreibung">2. Description</a></li>
+                <li><a href="#voraussetzungen">3. Requirements</a></li>
+                <li><a href="#ki">4. AI features</a></li>
+                <li><a href="#abonnement">5. BeeFocus Pro</a></li>
+                <li><a href="#nutzungsrechte">6. Usage rights</a></li>
+                <li><a href="#verfuegbarkeit">7. Availability</a></li>
+                <li><a href="#haftung">8. Liability</a></li>
+                <li><a href="#datenschutz">9. Privacy</a></li>
+                <li><a href="#aenderungen">10. Changes</a></li>
+                <li><a href="#recht">11. Governing law</a></li>
+                <li><a href="#kontakt">12. Contact</a></li>
               </ol>
             </nav>
 
             <article class="legal-article">
-            <section class="legal-block" id="geltungsbereich">
-            <h2>1. Scope</h2>
-            <p>
-              These Terms and Conditions apply to the use of the BeeFocus app
-              (hereinafter referred to as the "App"), developed and operated by
-              Torben Lehneke (hereinafter referred to as the "Provider").
-            </p>
+              <section class="legal-block" id="geltungsbereich">
+                <h2>1. Scope</h2>
+                <p>These terms apply to the BeeFocus app by Torben Lehneke (provider). Apple’s App Store terms apply in addition.</p>
+              </section>
 
-            </section>
+              <section class="legal-block" id="leistungsbeschreibung">
+                <h2>2. Description</h2>
+                <p>BeeFocus is a productivity app for iPhone and iPad. It includes task management, a focus timer, habits, daily planning, widgets and the assistant “Bee”. The core features are free. BeeFocus Pro unlocks additional content and features.</p>
+              </section>
 
-            <section class="legal-block" id="leistungsbeschreibung">
-            <h2>2. Description of Services</h2>
-            <p>
-              BeeFocus is a productivity app for iPhone, iPad and Apple Watch.
-              The App includes features for task management, focus support,
-              habit tracking and daily planning. Certain features are available
-              exclusively as part of a paid subscription (BeeFocus Pro).
-            </p>
+              <section class="legal-block" id="voraussetzungen">
+                <h2>3. Requirements</h2>
+                <p>You need a compatible Apple device with an iOS version supported by the app and an Apple ID. Syncing requires iCloud. “Bee” uses Apple Intelligence and is only available on suitable devices running iOS 26 or later.</p>
+              </section>
 
-            </section>
+              <section class="legal-block" id="ki">
+                <h2>4. AI features</h2>
+                <p>Answers and suggestions from “Bee” are generated automatically and may be incomplete or wrong. Check important details such as dates and deadlines yourself.</p>
+              </section>
 
-            <section class="legal-block" id="voraussetzungen">
-            <h2>3. Requirements for Use</h2>
-            <p>
-              The App requires a compatible Apple device with a current iOS
-              version and an Apple ID account. An iCloud account is required to
-              use iCloud synchronization.
-            </p>
+              <section class="legal-block" id="abonnement">
+                <h2>5. BeeFocus Pro: subscription and one-time purchase</h2>
+                <p>BeeFocus Pro is available as a monthly subscription, a yearly subscription and a one-time purchase. The exact scope of Pro is shown in the app and in the App Store.</p>
+                <p>Monthly and yearly subscriptions start with a 7-day free trial. After that the subscription renews automatically for the same period unless you cancel it at least 24 hours before it ends in your Apple ID settings. You see prices and terms in the App Store before buying. Apple handles billing. The one-time purchase is paid once and unlocks Pro permanently.</p>
+                <p>You can restore purchases in the app. Refunds and the right of withdrawal follow Apple’s rules, because the purchase is made through the App Store.</p>
+              </section>
 
-            </section>
+              <section class="legal-block" id="nutzungsrechte">
+                <h2>6. Usage rights</h2>
+                <p>You receive a non-transferable, non-exclusive right to use the app on your own Apple devices. Copying, passing on and modifying the app is not permitted.</p>
+              </section>
 
-            <section class="legal-block" id="abonnement">
-            <h2>4. Subscription &amp; Payment</h2>
-            <p>
-              BeeFocus Pro is offered as a subscription through the Apple App
-              Store. Billing is handled through the user's Apple account. The
-              subscription renews automatically unless it is cancelled in the
-              Apple ID settings at least 24 hours before the end of the current
-              period. The Provider has no influence over payment processing,
-              which is handled exclusively by Apple.
-            </p>
+              <section class="legal-block" id="verfuegbarkeit">
+                <h2>7. Availability and changes</h2>
+                <p>I aim for stable operation but cannot guarantee uninterrupted use. Features may change with updates.</p>
+              </section>
 
-            </section>
+              <section class="legal-block" id="haftung">
+                <h2>8. Liability</h2>
+                <p>I am fully liable for intent and gross negligence, for injury to life, body and health, and under the Product Liability Act. For simple negligence I am only liable for breach of essential contractual obligations and limited to foreseeable, typical damage. Please also back up important data, for example with an iCloud backup.</p>
+              </section>
 
-            <section class="legal-block" id="nutzungsrechte">
-            <h2>5. Rights of Use</h2>
-            <p>
-              The Provider grants the user a non-transferable, non-exclusive
-              right to use the App on the user's own Apple devices. Reproduction,
-              distribution or modification of the App is not permitted.
-            </p>
+              <section class="legal-block" id="datenschutz">
+                <h2>9. Privacy</h2>
+                <p>Information on how personal data is processed is in the <a class="inline-link" href="datenschutz.html">privacy policy</a>.</p>
+              </section>
 
-            </section>
+              <section class="legal-block" id="aenderungen">
+                <h2>10. Changes to these terms</h2>
+                <p>I will announce changes in the app or on the website. Changes that disadvantage you only apply with your consent.</p>
+              </section>
 
-            <section class="legal-block" id="verfuegbarkeit">
-            <h2>6. Availability</h2>
-            <p>
-              The Provider endeavors to ensure continuous availability of the
-              App, but does not guarantee uninterrupted operation. Maintenance,
-              updates or technical issues may temporarily restrict availability.
-            </p>
+              <section class="legal-block" id="recht">
+                <h2>11. Governing law</h2>
+                <p>German law applies. Mandatory consumer protection rules of the country where you live remain unaffected.</p>
+              </section>
 
-            </section>
+              <section class="legal-block" id="kontakt">
+                <h2>12. Contact</h2>
+                <p>Torben Lehneke<br />Email: <a class="inline-link" href="mailto:lehneketorben@gmail.com">lehneketorben@gmail.com</a><br />Website: <a class="inline-link" href="https://www.torbenlehneke.de">https://www.torbenlehneke.de</a></p>
+              </section>
 
-            <section class="legal-block" id="haftung">
-            <h2>7. Disclaimer of Liability</h2>
-            <p>
-              The App is intended to support personal productivity. The Provider
-              assumes no liability for data loss, lost productivity or other
-              indirect damages resulting from the use or inability to use the
-              App. Use is at the user's own responsibility.
-            </p>
-
-            </section>
-
-            <section class="legal-block" id="datenschutz">
-            <h2>8. Privacy</h2>
-            <p>
-              Information on the processing of personal data can be found in the
-              privacy policy at
-              <a class="inline-link" href="https://www.torbenlehneke.de/apps/beefocus/datenschutz.html">
-                https://www.torbenlehneke.de/apps/beefocus/datenschutz.html
-              </a>.
-            </p>
-
-            </section>
-
-            <section class="legal-block" id="aenderungen">
-            <h2>9. Changes</h2>
-            <p>
-              The Provider reserves the right to change these Terms and
-              Conditions at any time. Changes will be announced in the App or on
-              the website. Continued use of the App after a change constitutes
-              acceptance of the updated Terms.
-            </p>
-
-            </section>
-
-            <section class="legal-block" id="recht">
-            <h2>10. Applicable Law</h2>
-            <p>
-              The law of the Federal Republic of Germany applies. The place of
-              jurisdiction, where legally permissible, is the Provider's place of
-              residence.
-            </p>
-
-            </section>
-
-            <section class="legal-block" id="kontakt">
-            <h2>11. Contact</h2>
-            <p>
-              Torben Lehneke<br />
-              Email:
-              <a class="inline-link" href="mailto:lehneketorben@gmail.com">lehneketorben@gmail.com</a><br />
-              Website:
-              <a class="inline-link" href="http://www.torbenlehneke.de">http://www.torbenlehneke.de</a>
-            </p>
-            </section>
             </article>
           </div>
         </div>
