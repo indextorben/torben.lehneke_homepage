@@ -711,3 +711,4 @@ body[data-showcase] .product-frame-tablet { flex-basis: clamp(260px, 32vw, 640px
 .exam-shots { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .exam-shots img { display: block; width: 100%; height: auto; border-radius: 20px; }
 @media (max-width: 760px) { .exam-grid { grid-template-columns: 1fr; } }
+.exam-copy .btn-primary { color: #fff; }
