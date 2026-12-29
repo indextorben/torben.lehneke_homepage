@@ -28,13 +28,13 @@ module.exports = {
     steps: [
       { screen: 'tasks', title: t('Gedanken raus.\nKlarheit rein.', 'Clear your mind.\nFind your direction.'), text: t('Aufgaben sammeln, Prioritäten setzen und den Tag strukturieren. Deine nächste Aktion bekommt ihren Platz.', 'Capture tasks, set priorities and structure your day. Give your next action a place.'), label: t('Aufgaben', 'Tasks') },
       { screen: 'timer', title: t('Jetzt zählt\nnur dieser Moment.', 'Right now,\nthis moment matters.'), text: t('Der Fokus-Timer begleitet deine Session. Ein ruhiger Raum für konzentriertes Arbeiten – mit Zeit für die nächste Pause.', 'The focus timer accompanies your session. A calm space for concentrated work—with time for your next break.'), label: t('Fokus-Sessions', 'Focus sessions') },
-      { screen: 'habits', title: t('Kleine Schritte.\nDein eigener Rhythmus.', 'Small steps.\nYour own rhythm.'), text: t('Gewohnheiten, Ziele und Reflexion verbinden einzelne Tage. Gestalte Routinen, die zu deinem Alltag passen.', 'Habits, goals and reflection connect individual days. Shape routines that fit your everyday life.'), label: t('Habits & Reflexion', 'Habits & reflection') },
+      { screen: 'habits', title: t('Kleine Schritte.\nDein eigener Rhythmus.', 'Small steps.\nYour own rhythm.'), text: t('Gewohnheiten, Ziele und Statistiken verbinden einzelne Tage. Gestalte Routinen, die zu deinem Alltag passen.', 'Habits, goals and statistics connect individual days. Shape routines that fit your everyday life.'), label: t('Gewohnheiten & Ziele', 'Habits & goals') },
       { screen: 'stats', title: t('Fortschritt\nwird sichtbar.', 'See your\nprogress.'), text: t('Statistiken geben deinem Verlauf eine Form. Entdecke, wie sich deine Fokuszeit und Aufgaben über die Zeit entwickeln.', 'Statistics give your history a shape. Explore how your focus time and tasks develop over time.'), label: t('Statistiken', 'Statistics') }
     ],
     gallery: [
-      ['apps/beefocus/assets/Iphone/Tasks.PNG', t('Aufgaben', 'Tasks')],
-      ['apps/beefocus/assets/Iphone/Timer.PNG', t('Fokus-Timer', 'Focus timer')],
-      ['apps/beefocus/assets/Iphone/Statistik.PNG', t('Statistiken', 'Statistics')]
+      ['apps/beefocus/assets/store/iphone-4.webp', t('Aufgaben', 'Tasks')],
+      ['apps/beefocus/assets/store/iphone-1.webp', t('Fokus-Timer', 'Focus timer')],
+      ['apps/beefocus/assets/store/iphone-5.webp', t('Fokuspunkte & Themes', 'Focus points & themes')]
     ]
   },
   cmdfind: {

@@ -698,3 +698,8 @@ html[data-theme="dark"] .feat-chip::before {
   color: var(--muted);
   font-size: 0.92rem;
 }
+
+/* App-Store-Bilder in der Galerie */
+body[data-showcase] .product-frame { aspect-ratio: auto; align-self: flex-start; }
+body[data-showcase] .product-frame img { width: 100%; height: auto; }
+body[data-showcase] .product-frame-tablet { flex-basis: clamp(260px, 32vw, 640px); }
