@@ -965,6 +965,12 @@
           ".trust-row .trust-item:nth-child(3)": "✓ Clear",
           ".hero-card strong": "Your day in 30 seconds",
           ".hero-card p": "Morning overview, timer and calendar in one flow.",
+          "#klausur h2": "Add your exam, get a study plan",
+          "#klausur .lead": "Enter the date and topics. BeeFocus spreads the study sessions backwards to exam day, with review days before it.",
+          "#klausur .bullets li:nth-child(1)": "Tick off topics and see how many days are left",
+          "#klausur .bullets li:nth-child(2)": "Turn study sessions into tasks with due dates if you like",
+          "#klausur .bullets li:nth-child(3)": "Free to use, re-planning with Pro",
+          "#klausur .btn": "Get it free on the App Store",
           "#benefits h2": "Clear focus, less friction",
           "#benefits .lead":
             "BeeFocus reduces everything to what matters so you can start faster.",
