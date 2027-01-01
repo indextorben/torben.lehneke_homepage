@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Arbeitszeit pro Woche eintragen, Überstunden oder Minusstunden sofort sehen und als Stundenzettel drucken. Kostenlos, ohne Anmeldung, ohne Übertragung deiner Zeiten." />
+    <meta name="robots" content="index,follow" />
+    <meta name="author" content="Torben Lehneke" />
+    <meta name="theme-color" content="#0b5fff" />
+    <link rel="canonical" href="https://www.torbenlehneke.de/apps/beework/ueberstunden-rechner.html" />
+    <title>Überstunden-Rechner: Wochenstunden und Saldo kostenlos berechnen</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.torbenlehneke.de/apps/beework/ueberstunden-rechner.html" />
+    <meta property="og:title" content="Überstunden-Rechner: Wochenstunden und Saldo kostenlos berechnen" />
+    <meta property="og:description" content="Arbeitszeit pro Woche eintragen, Überstunden oder Minusstunden sofort sehen und als Stundenzettel drucken. Kostenlos, ohne Anmeldung, ohne Übertragung deiner Zeiten." />
+    <meta property="og:locale" content="de_DE" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta name="apple-itunes-app" content="app-id=6783677195" />
+    <link rel="stylesheet" href="../../style.css?v=11" />
+    <link rel="stylesheet" href="beework.css?v=3" />
+  <link rel="stylesheet" href="../../experience/site.css?v=3" />
+  <link rel="stylesheet" href="ueberstunden-rechner.css?v=1" />
+</head>
+  <body class="beefocus beework" data-i18n-page="beework-calculator">
+    <header class="site-header app-header" id="top">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="BeeWork Startseite">
+          <span class="brand-mark beework-mark" aria-hidden="true">BW</span>
+          <span class="brand-text"><span class="brand-name">BeeWork</span><span class="brand-sub">Überstunden-Rechner</span></span>
+        </a>
+        <nav class="nav" aria-label="BeeWork Navigation">
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu"><span class="sr-only">Menü öffnen</span><span aria-hidden="true" class="hamburger"></span></button>
+          <div class="nav-menu" id="navMenu">
+            <a class="nav-link" href="index.html">Zur App-Seite</a>
+            <a class="nav-link" href="../../datenschutz.html">Datenschutz</a>
+            <a class="nav-link nav-cta" href="../../index.html">Zur Homepage</a>
+          </div>
+        </nav>
+        <div class="header-actions">
+          <a class="home-link-btn" href="../../index.html" aria-label="Zur Homepage"><span class="icon" aria-hidden="true">←</span><span class="home-label">Zur Homepage</span></a>
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Dark Mode umschalten" aria-pressed="false"><span class="icon" aria-hidden="true">◐</span></button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="calc-main">
+      <div class="container">
+        <h1><span class="screen-only">Überstunden-Rechner</span><span class="print-only">Stundenzettel</span></h1>
+        <p class="lead">Trag deine Arbeitszeiten der Woche ein. Du siehst sofort, wie viele Überstunden oder Minusstunden du hast. Deine Angaben bleiben in deinem Browser und werden nicht gespeichert.</p>
+
+        <form id="calc" class="calc-layout" autocomplete="off">
+          <div>
+            <p class="print-only">Name: ______________________________ &nbsp; Woche vom: ____________________</p>
+            <div class="calc-settings">
+              <label for="target">Wochenstunden laut Vertrag<input id="target" type="text" inputmode="decimal" value="40" /></label>
+              <label for="before">Bisheriges Stundenkonto<input id="before" type="text" value="0" aria-describedby="before-help" /><small id="before-help">In Stunden, bei Minusstunden zum Beispiel -3,5</small></label>
+            </div>
+            <table class="calc-table">
+              <thead><tr><th scope="col">Tag</th><th scope="col">Beginn</th><th scope="col">Ende</th><th scope="col">Pause (Min.)</th><th scope="col">Arbeitszeit</th></tr></thead>
+              <tbody id="rows"></tbody>
+            </table>
+            <div class="calc-actions">
+              <button class="btn btn-secondary" type="button" id="copy-day">Montag für Dienstag bis Freitag übernehmen</button>
+              <button class="btn btn-secondary" type="button" id="print">Stundenzettel drucken oder als PDF sichern</button>
+              <button class="btn btn-secondary" type="button" id="clear-week">Zurücksetzen</button>
+            </div>
+          </div>
+          <aside class="calc-result" aria-label="Ergebnis">
+            <dl aria-live="polite">
+              <div class="is-main"><dt>Saldo dieser Woche</dt><dd id="sum-week">–</dd></div>
+              <div><dt>Gearbeitet</dt><dd id="sum-worked">–</dd></div>
+              <div><dt>Neues Stundenkonto</dt><dd id="sum-account">–</dd></div>
+            </dl>
+            <p class="calc-status" id="status" role="status"></p>
+            <div class="calc-hints" id="hints-box" hidden><strong>Bitte prüfen</strong><ul id="hints"></ul><p class="muted">Abgeglichen mit den allgemeinen Regeln aus §§ 3 und 4 Arbeitszeitgesetz. Für manche Berufe und Tarifverträge gelten Ausnahmen.</p></div>
+          </aside>
+          <div class="print-only sign"><span>Datum, Unterschrift Arbeitnehmer/in</span><span>Datum, Unterschrift Arbeitgeber/in</span></div>
+        </form>
+
+        <section class="calc-app">
+          <div><h2>Nicht jede Woche neu eintippen</h2><p>BeeWork erfasst deine Zeiten mit einem Tipp und führt dein Stundenkonto automatisch weiter.</p></div>
+          <a class="btn btn-primary" href="https://apps.apple.com/de/app/beework-zeiterfassung/id6783677195" target="_blank" rel="noreferrer">BeeWork im App Store laden</a>
+        </section>
+
+        <section class="calc-info">
+          <h2>So werden Überstunden berechnet</h2>
+          <p>Für jeden Tag gilt: Ende minus Beginn minus Pause. Die Summe der Woche minus deine vertraglichen Wochenstunden ergibt den Saldo. Liegt das Ende vor dem Beginn, rechnet der Rechner mit einer Schicht über Mitternacht.</p>
+          <p><strong>Beispiel:</strong> Fünf Tage von 8:00 bis 17:00 Uhr mit 30 Minuten Pause sind 42:30 Stunden. Bei einem Vertrag über 40 Stunden bleiben 2:30 Überstunden.</p>
+          <h2>Welche Pausen sind vorgeschrieben?</h2>
+          <p>Bei mehr als 6 bis zu 9 Stunden Arbeitszeit sind nach § 4 Arbeitszeitgesetz mindestens 30 Minuten Pause vorgesehen, bei mehr als 9 Stunden mindestens 45 Minuten.</p>
+          <h2>Wie lange darf ein Arbeitstag sein?</h2>
+          <p>Nach § 3 Arbeitszeitgesetz sind 8 Stunden pro Werktag die Regel. Bis zu 10 Stunden sind möglich, wenn der Durchschnitt innerhalb von sechs Kalendermonaten oder 24 Wochen bei 8 Stunden bleibt.</p>
+          <p class="muted">Der Rechner ersetzt keine Rechtsberatung. Ob und wie Überstunden bezahlt werden, steht in deinem Arbeits- oder Tarifvertrag.</p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer app-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand"><div class="brand-line"><span class="brand-mark beework-mark" aria-hidden="true">BW</span><strong>BeeWork</strong></div><p class="muted">Arbeitszeit im klaren Blick.</p></div>
+        <div class="footer-links" aria-label="Navigation"><a href="index.html#features" class="footer-link">Features</a><a href="index.html#preise" class="footer-link">BeeWork Pro</a><a href="../../datenschutz.html" class="footer-link">Datenschutz</a><a href="nutzungsbedingungen.html" class="footer-link">Nutzungsbedingungen</a><a href="../../impressum.html" class="footer-link">Impressum</a><a href="mailto:lehneketorben@gmail.com?subject=BeeWork" class="footer-link">Support</a></div>
+      </div>
+      <div class="container footer-bottom"><small>© <span id="year"></span> BeeWork. Alle Rechte vorbehalten.</small></div>
+      <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+    </footer>
+    <script src="../../script.js?v=16" defer></script>
+    <script src="ueberstunden-rechner.js?v=1" defer></script>
+  </body>
+</html>
