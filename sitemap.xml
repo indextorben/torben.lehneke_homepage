@@ -13,6 +13,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.torbenlehneke.de/apps/beefocus/lernplan-rechner.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://www.torbenlehneke.de/apps/beework/</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
